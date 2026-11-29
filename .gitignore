@@ -1,0 +1,61 @@
+# Local screenshots and release archives
+/screenshots/
+/screenshots-*/
+**/screenshots/
+**/screenshot*.png
+**/ss*.png
+/preview*.png
+*.zip
+*.zip.tmp
+
+# Raw source images (WebP versions are tracked)
+*.jfif
+
+# Personal calendars and wallpaper backups
+*.ics
+*.ical
+little-blue-room-*.json
+/backup/
+/backups/
+
+# Credentials and local configuration
+.env
+.env.*
+.envrc
+.npmrc
+.netrc
+.git-credentials
+*.pem
+*.key
+*.pfx
+*.p12
+*.p8
+*.jks
+*.keystore
+*.kdbx
+*.secret
+*.token
+id_rsa*
+id_ed25519*
+client_secret*.json
+credentials*.json
+secrets*.json
+service-account*.json
+service_account*.json
+oauth-token*.json
+tokens*.json
+/credentials/
+/secrets/
+/.aws/
+/.ssh/
+/.config/gh/
+/.codex/
+/.agents/
+
+# Tooling and editor files
+/node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+screenshots-widget-little-blue-room
